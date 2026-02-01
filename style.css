@@ -1,0 +1,35 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+}
+
+body {
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background-color: #ddd3d3;
+}
+
+.container {
+  background: rgb(67, 192, 175);
+  padding: 2rem;
+  border-radius: 8px;
+  text-align: center;
+  width: 300px;
+}
+
+#value {
+  font-size: 3rem;
+  margin: 1rem 0;
+}
+
+.buttons button {
+  background-color: rgb(238, 224, 33);  
+  padding: 0.5rem 1rem;
+  margin: 0.3rem;
+  font-size: 1rem;
+  cursor: pointer;
+}
